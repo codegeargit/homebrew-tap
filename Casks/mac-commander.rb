@@ -1,6 +1,6 @@
 cask "mac-commander" do
-  version "1.15.3"
-  sha256 "fb2b7f783d1241458b405f79802f9fe2525c850f0b9fd0d805581d051d163147"
+  version "1.16.0"
+  sha256 "a266205106b6426bfecac155857039b922626359702854f27e0c651b0ac870e6"
 
   url "https://github.com/codegeargit/mac-commander-releases/releases/download/v#{version}/MacCommander-#{version}.dmg"
   name "Mac Commander"
